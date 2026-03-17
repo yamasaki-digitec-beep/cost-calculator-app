@@ -1,0 +1,30 @@
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(ellipse 90% 55% at 15% -10%, rgba(56,189,248,.18) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 85% 105%, rgba(14,165,233,.13) 0%, transparent 50%);
+  font-family: "Noto Sans JP", sans-serif;
+  color: #1e293b;
+  padding: 32px 16px;
+  word-break: auto-phrase;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 { text-wrap: balance; }
+p, span, li { text-wrap: pretty; }
+
+#root {
+  width: 100%;
+  display: contents;
+}
